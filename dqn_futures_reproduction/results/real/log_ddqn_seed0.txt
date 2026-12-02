@@ -1,0 +1,18 @@
+data=real bars=62030 (2013-01-01 23:00:00 .. 2018-06-19 10:30:00), bars/year=11360
+train: 2013-01-01 .. 2017-04-05 | test: 2017-04-05 .. 2018-06-19
+
+=== DDQN seed=0 episodes=3 ===
+  steps/episode=48210, total updates=1446, eps_d=8.64e-04
+  episode 1/3: mean contract log-return=-0.652 eps=0.583 loss=1.98e-07 (481s)
+  episode 2/3: mean contract log-return=-0.375 eps=0.167 loss=2.82e-07 (694s)
+  episode 3/3: mean contract log-return=-0.214 eps=0.000 loss=1.69e-07 (1116s)
+                AR   MDD     AS
+contract                       
+Contract 26  0.666 0.068  3.243
+Contract 27 -0.273 0.142 -2.378
+Contract 28 -0.724 0.262 -5.260
+Contract 29 -0.230 0.108 -2.148
+Contract 30  0.207 0.166  0.781
+Contract 31 -0.023 0.125 -0.143
+Contract 32 -0.675 0.185 -7.669
+DDQN avg AR=-15.0% MDD=15.1% AS=-1.94  (train time 2333s)
